@@ -1,0 +1,6 @@
+{
+  "name": "B.Tech Calculus Study Hub",
+  "description": "An interactive, visual, and comprehensive calculus learning suite tailored for B.Tech engineering students, featuring topic walkthroughs, dynamic graphing labs, formula banks, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
